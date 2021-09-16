@@ -47,3 +47,34 @@ Kun tietokannasta halutaan tehdä kyselyitä (query), on oikean tulosjoukon (res
 | Liitos | Käyttötarkoitus |
 |---|---|
 Sisäliitos (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa hakukriteeri on sama
+Ulkoliitos (outer join) | tulosjoukkoon tulee toisesta taulusta kaikki rivit ja toisesta ne, joissa hakukriteeri on sama
+luonnollinen liitos (natural join) | kuten sisäliitos, mutta kriteerejä ei tarvitse kirjoittaa
+
+## Sisäliitos
+Yleisin ja tärkein taulujen välinen liitos. Tulosjoukkoon tulevat vain ne rivit, missä määriteltyjen sarakkeiden arvot ovat samat. Seuraavassa koodikatkelmassa on esimerkki vuokraustietokannasta:
+
+```sql
+-- Haetaan kaikki asiakkaat, joilla on vuokraus
+SELECT vuokraus.asiakasnumero, asiakas.yritys, asiakas.postitoimipaikka 
+FROM vuokraus INNER JOIN asiakas ON vuokraus.asiakasnumero = asiakas.asiakasnumero 
+```
+Tulosjoukkoon (result set) tulevat vain niiden asiakkaiden tiedot, joiden asiakasnumero löytyy vuokraus-taulusta.
+
+Samaan lopputulokseen pääsee myös perinteisiä ehtoja käyttämällä:
+
+```sql
+-- Haetaan kaikki asiakkaat, joilla on vuokraus
+SELECT vuokraus.asiakasnumero, asiakas.yritys, asiakas.postitoimipaikka 
+FROM vuokraus, asiakas
+WHERE asiakas.asiakasnumero = vuokraus.asiakasnumero 
+```
+## Ulkoliitokset
+Ulkoliitoksia on kolmea eri tyyppiä: vasen (left), oikea (right) täydellinen (full) ulkoliitos. SQLite tukee kuitenkin ainoastaan vasenta ulkoliitosta. Siinä ensinmainitusta (vasemmasta) taulusta saadaan kaikki rivit ja toisesta (oikeasta) taulusta ne rivit joissa on sama tieto. Esim.
+
+```sql
+-- Joulukorttilista: kaikki asiakkaat asiakas-taulusta ja yhteyshenkilö-taulusta vastaavat rivit. Postitoimipaikat aakkostettuna
+SELECT asiakas.asiakasnumero, asiakas.yritys, yhteyshenkilo.etunimi, yhteyshenkilo.sukunimi,
+	asiakas.laskutusosoite, asiakas.postinumero, asiakas.postitoimipaikka 
+FROM asiakas LEFT OUTER JOIN yhteyshenkilo ON asiakas.asiakasnumero = yhteyshenkilo.asiakasnumero
+ORDER BY postitoimipaikka 
+```
