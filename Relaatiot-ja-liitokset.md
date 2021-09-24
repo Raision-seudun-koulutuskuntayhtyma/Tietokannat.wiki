@@ -46,8 +46,8 @@ Kun tietokannasta halutaan tehdä kyselyitä (query), on oikean tulosjoukon (res
 
 | Liitos | Käyttötarkoitus |
 |---|---|
-Sisäliitos (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa hakukriteeri on sama
-Ulkoliitos (outer join) | tulosjoukkoon tulee toisesta taulusta kaikki rivit ja toisesta ne, joissa hakukriteeri on sama
+Sisäliitos (inner join) | tulosjoukkoon tulevat ne rivit molemmista tauluista, joissa vastinkenttien arvot ovat samat
+Ulkoliitos (outer join) | tulosjoukkoon tulee toisesta taulusta kaikki rivit ja toisesta ne, joissa vastintenttien arvo on sama
 luonnollinen liitos (natural join) | kuten sisäliitos, mutta kriteerejä ei tarvitse kirjoittaa
 
 ## Sisäliitos
