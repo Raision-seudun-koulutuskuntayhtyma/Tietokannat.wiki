@@ -74,9 +74,11 @@ WHERE membership_status = 'gold' AND id LIKE '48Z%';
 Henkilöid on `67318` eli murhaaja on **Jeremy Bowers**
 
 ### kysely
+```sql
 SELECT drivers_license.id AS license, person.id as person
 FROM drivers_license INNER JOIN person ON drivers_license.id = person.license_id
 WHERE plate_number LIKE '%H42W%' AND Gender = 'male' AND person.id IN (28819, 67318);
+```
 
 
 # 2. Silminnäkijän kuulustelu
