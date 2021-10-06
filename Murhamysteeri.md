@@ -39,7 +39,7 @@ WHERE address_street_name  = 'Northwestern Dr' AND address_number = 4919;
 
 | id | name | license_id | address_number | address_street_name	| ssn |
 |---|---|---|---|---|---|
-16371 |	Annabel Miller | 490173	103 | Franklin Ave
+16371 |	Annabel Miller | 490173 | 103 | Franklin Ave
 
 ## Kysely
 
