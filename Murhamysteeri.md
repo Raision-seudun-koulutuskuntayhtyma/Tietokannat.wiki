@@ -64,7 +64,7 @@ WHERE address_street_name  = 'Franklin Ave' AND name LIKE 'Annabel%';
 
 ### kysely:
 
-```sql```
+```sql
 SELECT *
 FROM get_fit_now_member
 WHERE membership_status = 'gold' AND id LIKE '48Z%';
