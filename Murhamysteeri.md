@@ -1,8 +1,8 @@
 # Rikostapahtuma
 
-Murhamysteeri löytyy osoitteesta ![https://mystery.knightlab.com/](https://mystery.knightlab.com/)
+Murhamysteeri löytyy osoitteesta [https://mystery.knightlab.com/](https://mystery.knightlab.com/)
 
-Security footage shows that there were 2 witnesses. The first witness lives at the last house on "Northwestern Dr". The second witness, named Annabel, lives somewhere on "Franklin Ave".
+> Security footage shows that there were 2 witnesses. The first witness lives at the last house on "Northwestern Dr". The second witness, named Annabel, lives somewhere on "Franklin Ave".
 
 ## Kysely:
 
@@ -13,6 +13,7 @@ WHERE city = 'SQL City' AND type = 'murder' AND date = 20180115;
 ```
 
 # 1. Silminnäkijä
+
 Viimeinen talo Northwestern Dr:lla on 4919
 
 ## Kysely
@@ -24,15 +25,17 @@ WHERE address_street_name = 'Northwestern Dr';
 ```
 Siellä asuu
 
-id	name	license_id	address_number	address_street_name	ssn
-14887	Morty Schapiro	118009	4919	Northwestern Dr	111564949
+| id | name | license_id | address_number | address_street_name	| ssn |
+|---|---|---|---|---|---|
+14887 |	Morty Schapiro	| 118009 | 4919	| Northwestern Dr |111564949
 
+```sql
 SELECT *
 FROM person
 WHERE address_street_name  = 'Northwestern Dr' AND address_number = 4919;
+```
 
-
-2. Silminnäkijä
+# 2. Silminnäkijä
 
 id	name	license_id	address_number	address_street_name	ssn
 16371	Annabel Miller	490173	103	Franklin Ave
