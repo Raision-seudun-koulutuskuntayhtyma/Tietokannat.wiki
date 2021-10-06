@@ -83,12 +83,14 @@ WHERE plate_number LIKE '%H42W%' AND Gender = 'male' AND person.id IN (28819, 67
 
 # 2. Silminnäkijän kuulustelu
 
-person_id | transcript
+|person_id | transcript |
+|---|---|
 16371 | I saw the murder happen, and I recognized the killer from my gym when I was working out last week on January the 9th.
 
 Mahdolliset murhaajat:
 
-membership_id | person_id
+| membership_id | person_id |
+|---|---|
 48Z55 | 67318
 48Z7A | 28819
 
