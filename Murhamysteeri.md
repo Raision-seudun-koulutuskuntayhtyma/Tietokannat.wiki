@@ -37,28 +37,38 @@ WHERE address_street_name  = 'Northwestern Dr' AND address_number = 4919;
 
 # 2. Silminnäkijä
 
-id	name	license_id	address_number	address_street_name	ssn
-16371	Annabel Miller	490173	103	Franklin Ave
+| id | name | license_id | address_number | address_street_name	| ssn |
+|---|---|---|---|---|---|
+16371 |	Annabel Miller | 490173	103 | Franklin Ave
 
-kysely:
+## Kysely:
+
+```sql
 SELECT *
 FROM person
 WHERE address_street_name  = 'Franklin Ave' AND name LIKE 'Annabel%';
+```
 
-1. Silminnäkijän kuulustelu:
+# 1. Silminnäkijän kuulustelu:
 
-person_id	transcript
-14887	I heard a gunshot and then saw a man run out. He had a "Get Fit Now Gym" bag. The membership number on the bag started with "48Z". Only gold members have those bags. The man got into a car with a plate that included "H42W".
+| person_id | transcript |
+|---|---|
+14887 |	I heard a gunshot and then saw a man run out. He had a "Get Fit Now Gym" bag. The membership number on the bag started with "48Z". Only gold members have those bags. The man got into a car with a plate that included "H42W".
 
-Vaihtoehdot kassin perusteella
-id	person_id	name	membership_start_date	membership_status
-48Z7A	28819	Joe Germuska	20160305	gold
-48Z55	67318	Jeremy Bowers	20160101	gold
+## Vaihtoehdot kassin perusteella
 
-kysely:
+| id | person_id | name | membership_start_date | membership_status |
+|---|---|---|---|---|
+48Z7A | 28819 | Joe Germuska | 20160305 | gold
+48Z55 |	67318 |	Jeremy Bowers |	20160101 | gold
+
+### kysely:
+
+```sql```
 SELECT *
 FROM get_fit_now_member
 WHERE membership_status = 'gold' AND id LIKE '48Z%';
+```
 
 Vaihtoehdot rekisterin ja kassin perusteella
 Henkilöid on 67318 eli murhaaja on Jeremy Bowers
