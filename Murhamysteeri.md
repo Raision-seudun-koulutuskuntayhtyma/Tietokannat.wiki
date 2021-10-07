@@ -101,6 +101,26 @@ SELECT membership_id, person_id
 FROM get_fit_now_check_in INNER JOIN get_fit_now_member ON membership_id = id
 WHERE check_in_date = 20180109 AND membership_id IN ('48Z7A', '48Z55');
 ```
+## Kuulustelujen yhdistäminen
+Kyselyt voidaan myös yhdistää, jolloin muodostuu kaksi sisäkkäistä alikyselyä (`SELECT`-lause listan `IN` sisällä)
+
+```sql
+SELECT name
+FROM person
+WHERE id IN 
+	(SELECT person.id
+	FROM drivers_license INNER JOIN person ON drivers_license.id = person.license_id
+	WHERE plate_number LIKE '%H42W%' AND Gender = 'male' 
+		AND person.id IN
+			(SELECT person_id
+			FROM get_fit_now_member
+			WHERE membership_status = 'gold' AND id LIKE '48Z%')
+	INTERSECT
+	SELECT person_id
+	FROM get_fit_now_check_in INNER JOIN get_fit_now_member ON membership_id = id
+	WHERE check_in_date = 20180109)
+
+```
 
 # Murhan tilaajan selvittäminen
 Haetaan Jeremy Bowersin kuulustelupöytäkirja:
