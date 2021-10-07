@@ -147,8 +147,8 @@ WHERE gender = 'female' AND hair_color = 'red' AND car_make = 'Tesla'
 Toinen lähestymistapa on määritellä enemmän taulujen välisiä liitoksia:
 
 ```sql
-[13.16] Sergei Vasilyev
-    SELECT person.id, person.name, event_name, COUNT(person_id)
+-- [13.16] Sergei Vasilyev
+SELECT person.id, person.name, event_name, COUNT(person_id)
 FROM drivers_license
     INNER JOIN person ON license_id = drivers_license.id
     INNER JOIN facebook_event_checkin ON person.id = facebook_event_checkin.person_id
