@@ -122,6 +122,23 @@ WHERE id IN
 
 ```
 
+### Sergein ratkaisu
+
+Sergein ratkaisussa on käytetty pelkkiä liitosehtoja:
+
+```sql
+-- [13.30] Sergei Vasilyev
+SELECT drivers_license.id AS license, person.id, person.name
+FROM drivers_license
+   INNER JOIN person ON license_id = drivers_license.id
+   INNER JOIN get_fit_now_member ON person.id = person_id
+   INNER JOIN get_fit_now_check_in ON get_fit_now_member.id = membership_id
+WHERE gender = 'male'
+   AND plate_number LIKE '%H42W%'
+   AND membership_id LIKE '48Z%'
+   AND check_in_date = 20180109
+```
+
 # Murhan tilaajan selvittäminen
 Haetaan Jeremy Bowersin kuulustelupöytäkirja:
 > I was hired by a woman with a lot of money. I don't know her name but I know she's around 5'5" (65") or 5'7" (67"). She has red hair and she drives a Tesla Model S. I know that she attended the SQL Symphony Concert 3 times in December 2017.
