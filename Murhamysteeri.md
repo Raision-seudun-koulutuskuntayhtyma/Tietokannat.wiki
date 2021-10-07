@@ -160,4 +160,5 @@ WHERE gender = 'female'
    AND event_name = 'SQL Symphony Concert'
    AND date BETWEEN 20171201 AND 20171231
 
-```           
+```
+Murhan tilaajaksi selvisi **Miranda Priestly**           
