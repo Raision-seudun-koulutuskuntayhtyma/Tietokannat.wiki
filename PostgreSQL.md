@@ -28,4 +28,12 @@ ODBC-ajurin hakemisto: `C:\Program Files\PostgreSQL\psqlODBC`
 ## PGAdmin 4
 
 ## SQL Power Architect
-JDBC-ajurin lisääminen... 
+JDBC-ajurin pitää käydä lisäämässä käsin, jotta yhteyden muodostus tietokantaan onnistuu. Lisäyksen jälkeen SQL Power Architect on käynnistettävä uudelleen.
+
+![v1](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect1.png)
+
+![v2](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect2.png)
+
+![v3](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect%203.png)
+
+![v4](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect4.png)
