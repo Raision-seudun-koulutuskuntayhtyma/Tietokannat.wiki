@@ -8,6 +8,10 @@ Githubin oma työkalu `network` löytyy `insight`-välilehdeltä.
 
 ![Github network-työkalu](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/GithubNetwork.png)
 
+Sourcetree on tehokas ja monipuolinen työkalu haarojen hallintaan. Sen voi ladata osoitteesta [https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/). Seuraavassa kuvassa näkyvät haarat ohjelman näyttäminä.
+
 ![Sourcetreen haaranäkymä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/SourceTree.png)
+
+Visualstudio Code:n `Git Graph`-laajennuksella saa haarat näkymään suoraan editorissa. Laajennus mahdollistaa haarojen luonnin ja yhdistämisen.
 
 ![haarat vs codesta nähtynä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/VSCodei.png)
