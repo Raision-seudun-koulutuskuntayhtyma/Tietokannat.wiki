@@ -15,3 +15,19 @@ Sourcetree on tehokas ja monipuolinen työkalu haarojen hallintaan. Sen voi lada
 Visualstudio Code:n `Git Graph`-laajennuksella saa haarat näkymään suoraan editorissa. Laajennus mahdollistaa haarojen luonnin ja yhdistämisen.
 
 ![haarat vs codesta nähtynä](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/VSCodei.png)
+
+## Hallinnan terminologia
+Versionhallinnassa käytetään paljon termejä, jotka saattavat olla vieraita ja hankalasti hahmotettavia myös äidinkielenään englantia puhuville. Seuraavaan taulukkoon on kerätty keskeisiä termejä:
+
+| Termi | Merkitys |
+|---|---|
+Stage | Lisätään tiedosto versiohallintaan
+Commit | Luodaan muutoksista uusi versio
+Push | Lähetetään muutokset (etä)repositorioon
+Fetch | Tarkistetaan onko (etä)repositoriossa tapahtunut muutoksia
+Pull | Päivitetään muutokset repositorioon
+Branch | Haara, joka sisältää kopion aiemmin luodusta koodista
+Merge | Yhdistetään haara toiseen haaraan muuttamatta versioiden järjestystä
+Rebase | Yhdistetään haara toiseen haaraan ja muutetaan versioiden keskinäistä järjestystä
+Squash | Yhdistetään useita versiomuutoksia yhdeksi versiomuutokseksi
+Stash | Tilapäinen paikallinen paikallinen "jäädytys
