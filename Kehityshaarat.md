@@ -38,3 +38,5 @@ Hyvä englannin kielinen kuvaus keskeisistä termeistä löytyy [Cloud Gurun siv
 
 ## Strategiat
 Versioiden ja erityiseti haarojen hallintaa on olemassa useita vakiintuneita strategioita, joiden eduista ja haitoista käydään lähes samanlaista väittelyä kuin uskonnoista. Me käytämme tuotekehitys-ominaisuus strategiaa tässä harjoituksessa. Sovelluksen komponentteja luodaan `development`-haarassa. Jokaiselle komponentille luodaan oma haara `feature/komponentin_nimi`. Onnistuneiden testien jälkeen komponentin haara yhdistetään `development`-haaraan. Tarvittaessa muut voivat päivittää oman komponenttihaaransa yhdistämällä `development`-haaran omaan `feature/komponentin_nimi`-haaraan. `Development`-haaran muutoksien yhdistämisestä työnalla olevaan haaraan keskustellaan päivittäisessä Scrum-palaverissa.
+
+![Kehitys- ja ominaisuushaarat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/haarat.drawio.png)
