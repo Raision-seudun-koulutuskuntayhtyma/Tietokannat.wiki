@@ -45,8 +45,15 @@ JDBC-ajurin pitää käydä lisäämässä käsin, jotta yhteyden muodostus tiet
 
 ![v1](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect1.png)
 
+Avaa `Connection`-valikko (1) ja siirry `Database Connection Manager`-ikkunaan (2)
+
 ![v2](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect2.png)
+
+Valitse `JDBC Drivers` (1)
 
 ![v3](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect%203.png)
 
+Valitse palvelinalustaksi `PostgreSQL` (1), lisää ajurin sisältämä JAR-paketti `Add JAR`- painikkeella (2). Mahdolliset vanhat ajurit näkyvät alakentässä (3).
+
 ![v4](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect4.png)
+Valitaan dokumentaation mukaisesta hakemistosta käytössä olevaa `Java`-versiota vastaava ajuri (1).
