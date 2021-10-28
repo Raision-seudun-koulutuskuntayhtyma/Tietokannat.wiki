@@ -42,3 +42,7 @@ Versioiden ja erityiseti haarojen hallintaan on olemassa useita vakiintuneita st
 ![Kehitys- ja ominaisuushaarat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/haarat.drawio.png)
 
 Kaaviossa `main`-haarasta on luotu `development`-haara. Jotta haara näkyisi, siihen on tehtävä jokin päivitys (commit). Haarassa tehdään 2 komponenttia sovellukseen. Molemmille komponenteille on tehty oma haara (`feature1` ja `feature2`). Kun ensimmäinen komponentti (`feature1`) valmistui, sen haara yhdistettiin `development`-haaraan. Yhdistäminen luo oman päivityksen (commit) `development`-haaraan. Toisen komponentin (`feature2`) kehitys on ollut tässä vaiheessa vielä kesken. Valmistuneen komponentin koodi on saatu toisen komponentin haaran käyttöön yhdistämällä `development`-haara `feature2`-haaraan. Tämä luo uuden päivityksen `feature2`-haaraan. Kun komponentti on valmistunut, se on yhdistetty `development`-haaraan. Tämän jälkeen `development`-haara on yhdistetty `main`-haaraan kehityssyklin päätteeksi.
+
+# Projektinhallinta
+
+![Projektinhallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Projekti.png)
