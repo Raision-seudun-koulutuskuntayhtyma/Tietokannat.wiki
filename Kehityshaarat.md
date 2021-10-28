@@ -22,7 +22,7 @@ Versionhallinnassa käytetään paljon termejä, jotka saattavat olla vieraita j
 | Termi | Merkitys |
 |---|---|
 Origin | Etärepositorio
-Head | Viimeisin päivitys
+Head | Viimeisin versioitu päivitys
 Stage | Lisätään tiedosto versiohallintaan
 Commit | Luodaan muutoksista uusi versio
 Push | Lähetetään muutokset (etä)repositorioon
@@ -33,6 +33,8 @@ Merge | Yhdistetään haara toiseen haaraan muuttamatta versioiden järjestystä
 Rebase | Yhdistetään haara toiseen haaraan ja muutetaan versioiden keskinäistä järjestystä
 Squash | Yhdistetään useita versiomuutoksia yhdeksi versiomuutokseksi
 Stash | Tilapäinen paikallinen haaran "jäädytys"
+
+Hyvä englannin kielinen kuvaus keskeisistä termeistä löytyy [Cloud Gurun sivuilta](https://acloudguru.com/blog/engineering/git-terms-explained)
 
 ## Strategiat
 Versioiden ja erityiseti haarojen hallintaa on olemassa useita vakiintuneita strategioita, joiden eduista ja haitoista käydään lähes samanlaista väittelyä kuin uskonnoista. Me käytämme tuotekehitys-ominaisuus strategiaa tässä harjoituksessa. Sovelluksen komponentteja luodaan `development`-haarassa. Jokaiselle komponentille luodaan oma haara `feature/komponentin_nimi`. Onnistuneiden testien jälkeen komponentin haara yhdistetään `development`-haaraan. Tarvittaessa muut voivat päivittää oman komponenttihaaransa yhdistämällä `development`-haaran omaan `feature/komponentin_nimi`-haaraan. `Development`-haaran muutoksien yhdistämisestä työnalla olevaan haaraan keskustellaan päivittäisessä Scrum-palaverissa.
