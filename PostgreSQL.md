@@ -56,4 +56,5 @@ Valitse `JDBC Drivers` (1)
 Valitse palvelinalustaksi `PostgreSQL` (1), lisää ajurin sisältämä JAR-paketti `Add JAR`- painikkeella (2). Mahdolliset vanhat ajurit näkyvät alakentässä (3).
 
 ![v4](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect4.png)
+
 Valitaan dokumentaation mukaisesta hakemistosta käytössä olevaa `Java`-versiota vastaava ajuri (1).
