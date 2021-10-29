@@ -34,7 +34,7 @@ Rebase | Yhdistetään haara toiseen haaraan ja muutetaan versioiden keskinäist
 Squash | Yhdistetään useita versiomuutoksia yhdeksi versiomuutokseksi
 Stash | Tilapäinen paikallinen haaran "jäädytys"
 
-Hyvä englannin kielinen kuvaus keskeisistä termeistä löytyy [Cloud Gurun sivuilta](https://acloudguru.com/blog/engineering/git-terms-explained)
+Hyvä englanninkielinen kuvaus keskeisistä termeistä löytyy [Cloud Gurun sivuilta](https://acloudguru.com/blog/engineering/git-terms-explained)
 
 ## Strategiat
 Versioiden ja erityiseti haarojen hallintaan on olemassa useita vakiintuneita strategioita, joiden eduista ja haitoista käydään lähes samanlaista väittelyä kuin uskonnoista. Me käytämme tuotekehitys-ominaisuus-strategiaa tässä harjoituksessa. Sovelluksen komponentteja luodaan `development`-haarassa. Jokaiselle komponentille luodaan oma haara `feature/komponentin_nimi`. Onnistuneiden testien jälkeen komponentin haara yhdistetään `development`-haaraan. Tarvittaessa muut voivat päivittää oman komponenttihaaransa yhdistämällä `development`-haaran omaan `feature/komponentin_nimi`-haaraan. `Development`-haaran muutoksien yhdistämisestä työnalla olevaan haaraan keskustellaan päivittäisessä Scrum-palaverissa.
