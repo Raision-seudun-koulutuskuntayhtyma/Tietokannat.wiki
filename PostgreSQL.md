@@ -64,7 +64,8 @@ Valitaan dokumentaation mukaisesta hakemistosta käytössä olevaa `Java`-versio
 PostgreSQL-tietokannan saa Django-projektiin käyttöön seuraavasti.
 
 1. Luo Django-projektillesi PostgreSQL-tietokantaan uusi
-   käyttäjätunnus ja tietokanta esim. pgAdmin 4 -työkalulla.
+   käyttäjätunnus ja tietokanta.  Esim. pgAdmin 4 -työkalulla
+   se onnistuu seuraavasti:
    * Käyttäjän luominen löytyy kohdasta "Login/Group Roles" klikkaamalla
      oikealla hiiren napilla ja valitsemalla "Create" -> "Login/Group Role..."
    * Vastaavasti tietokannan luominen kohdasta "Databases"
