@@ -58,3 +58,35 @@ Valitse palvelinalustaksi `PostgreSQL` (1), lisää ajurin sisältämä JAR-pake
 ![v4](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Architect4.png)
 
 Valitaan dokumentaation mukaisesta hakemistosta käytössä olevaa `Java`-versiota vastaava ajuri (1).
+
+## PostgreSQL ja Django
+
+PostgreSQL-tietokannan saa Django-projektiin käyttöön seuraavasti.
+
+1. Luo Django-projektillesi PostgreSQL-tietokantaan uusi
+   käyttäjätunnus ja tietokanta esim. pgAdmin 4 -työkalulla.
+   * Käyttäjän luominen löytyy kohdasta "Login/Group Roles" klikkaamalla
+     oikealla hiiren napilla ja valitsemalla "Create" -> "Login/Group Role..."
+   * Vastaavasti tietokannan luominen kohdasta "Databases"
+2. Asenna psycopg2-ajuri Django-projektin virtuaaliympäristöön.
+   *HUOM!* Varmista, että virtuaaliympäristö on aktiivinen
+   eli `(venv)` näkyy komentokehotteen rivillä.
+   ```sh
+   pip install psycopg2
+   ```
+3. Muokkaa Django-projektin `settings.py`-tiedoston `DATABASES`-kohtaa
+   ja vaihda `default`-tietokannan asetuksiin seuraavat asiat:
+   ```python
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql',
+            'HOST': 'localhost',
+            'USER': 'käyttäjänimi',
+            'PASSWORD': 'salasana',
+            'NAME': 'tietokannan-nimi',
+        }
+    }
+    ```
+    missä `käyttäjänimi`, `salasana` ja `tietokannan-nimi` tilalle
+    tulee tietysti oikeat arvot sen mukaan millaisen käyttäjän ja tietokannan
+    loit kohdassa 1.
