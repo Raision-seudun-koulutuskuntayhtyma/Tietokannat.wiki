@@ -43,7 +43,7 @@ Versioiden ja erityiseti haarojen hallintaan on olemassa useita vakiintuneita st
 
 Kaaviossa `main`-haarasta on luotu `development`-haara. Jotta haara näkyisi, siihen on tehtävä jokin päivitys (commit). Haarassa tehdään 2 komponenttia sovellukseen. Molemmille komponenteille on tehty oma haara (`feature1` ja `feature2`). Kun ensimmäinen komponentti (`feature1`) valmistui, sen haara yhdistettiin `development`-haaraan. Yhdistäminen luo oman päivityksen (commit) `development`-haaraan. Toisen komponentin (`feature2`) kehitys on ollut tässä vaiheessa vielä kesken. Valmistuneen komponentin koodi on saatu toisen komponentin haaran käyttöön yhdistämällä `development`-haara `feature2`-haaraan. Tämä luo uuden päivityksen `feature2`-haaraan. Kun komponentti on valmistunut, se on yhdistetty `development`-haaraan. Tämän jälkeen `development`-haara on yhdistetty `main`-haaraan kehityssyklin päätteeksi.
 
-Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toiminnolle oma python-moduli tai tarvittaessa useampia moduleita. Jos monta henkilö tekee muutoksia yhteen samaan ohjelmatiedostoon, tuloksena on kaaos tai vähintäänkin vaikeasti ratkaistavia yhdistämisristiriitoja. Kun modulit on saatu valmiiksi / testauskuntoon, ne lisätään pääohjelmaan.
+Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toiminnolle oma python-moduli tai tarvittaessa useampia moduleita. Jos monta henkilö tekee muutoksia yhteen samaan ohjelmatiedostoon, tuloksena on kaaos tai vähintäänkin vaikeasti ratkaistavia yhdistämisristiriitoja (merge conflict). Kun modulit on saatu valmiiksi / testauskuntoon, ne lisätään pääohjelmaan.
 
 Kun `development`-haarasta luodaan `feature1`-haara siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla.
 
@@ -55,19 +55,19 @@ Vastaavasti haaraa `feature2` luotaessa tehdään moduli `feature2.py` ja lisät
 
 ![Toisen kehityshaaran modulit](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitF2.drawio.png)
 
-Kun `feature1`-haara on yhdistetty `development`-haaraan, se yhdistetään `feature2`-haaraan. Tämän jälkeen `feature1.py` on osa `feature2`-haaraa.
+Kun `feature1`-haara on yhdistetty `development`-haaraan, päivitetty `development`-haara yhdistetään `feature2`-haaraan. Tämän jälkeen `feature1.py` on osa `feature2`-haaraa.
 
 ![Molemmat modulit ominaisuushaarassa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitDev.drawio.png)
 
-Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan. Ennen yhdistämistä `feature2`-haarassa voidaan tarvittaessa muokata myös `feature1-py`-modulia ilman ristiriidan syntymistä. Niiden välttämiseksi `feature1`-haara kannattaa tuhota `development`-haaraan yhdistämisen jälkeen, jotta kukaan ei enää työskentelisi tässä haarassa. `feature1.py`-modulia ei myöskään pitäisi muokata suoraan `development`-haarassa, jos siihen tehdään muutoksia myös `feature2`-haarassa. 
+Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan. Ennen yhdistämistä `feature2`-haarassa voidaan tarvittaessa muokata myös `feature1-py`-modulia ilman ristiriidan syntymistä. Yhdistämisristiriitojen välttämiseksi `feature1`-haara kannattaa tuhota `development`-haaraan yhdistämisen jälkeen, jotta kukaan ei enää työskentelisi tässä haarassa. `feature1.py`-modulia ei myöskään pitäisi muokata suoraan `development`-haarassa, jos siihen tehdään muutoksia myös `feature2`-haarassa. 
 
 ```python
-# Tämä on sovelluksen pääohjelma
+# Tämä on sovelluksen pääohjelma main.py
 
 # Kirjastojen ja modulien käyttöönotot
-import settings1
-import feature1
-import feature2
+import settings1 # Tietokannan asetukset
+import feature1 # Haaran Feature1 uusi tai muokattu ohjelmakoodi
+import feature2 # Haaran Feature2 uusi tai muokattu ohjelmakoodi
 
 ```
 
