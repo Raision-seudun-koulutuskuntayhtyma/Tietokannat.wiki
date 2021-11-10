@@ -45,11 +45,11 @@ Kaaviossa `main`-haarasta on luotu `development`-haara. Jotta haara näkyisi, si
 
 Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toiminnolle oma python-moduli tai tarvittaessa useampia moduleita. Jos monta henkilöä tekee muutoksia yhteen samaan ohjelmatiedostoon, tuloksena on kaaos tai vähintäänkin vaikeasti ratkaistavia yhdistämisristiriitoja (merge conflict). Kun modulit on saatu valmiiksi / testauskuntoon, ne lisätään pääohjelmaan.
 
-Kun `development`-haarasta luodaan `feature1`-haara siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla. Kuvissa tiedostojen "elinkaari" on merkitty keltaisella taustavärillä.
+Kun `development`-haarasta luodaan `feature1`-haara, siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla. Kuvissa tiedostojen "elinkaari" on merkitty keltaisella taustavärillä.
 
 ![Ominaisuushaaran moduli](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitF1.drawio.png)
 
-Kun `feature1`-haara yhdistetään `development`-haaraan `feature1.py`-moduli näkyy siellä ja sen valmistumisesta kerrotaan esim. daily scrum -palaverissa tai viimeistään review-tilaisuudessa, jotta muut kehitystiimin jäsenet voivat päivittää oman haaransa `development`-haarasta. 
+Kun `feature1`-haara yhdistetään `development`-haaraan, `feature1.py`-moduli näkyy siellä ja sen valmistumisesta kerrotaan esim. daily scrum -palaverissa tai viimeistään review-tilaisuudessa, jotta muut kehitystiimin jäsenet voivat päivittää oman haaransa `development`-haarasta. 
 
 Vastaavasti haaraa `feature2` luotaessa tehdään moduli `feature2.py` ja lisätään se pääohjelmaan `main.py` `import`-komennolla.
 
@@ -61,6 +61,7 @@ Kun `feature1`-haara on yhdistetty `development`-haaraan, päivitetty `developme
 
 Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan. Ennen yhdistämistä `feature2`-haarassa voidaan tarvittaessa muokata myös `feature1-py`-modulia ilman ristiriidan syntymistä. Yhdistämisristiriitojen välttämiseksi `feature1`-haara kannattaa tuhota `development`-haaraan yhdistämisen jälkeen, jotta kukaan ei enää työskentelisi tässä haarassa. `feature1.py`-modulia ei myöskään pitäisi muokata suoraan `development`-haarassa, jos siihen tehdään muutoksia myös `feature2`-haarassa. 
 
+Esimerkissä ideana on luoda välttää kaikille yhteisten komponenttien tarpeetonta päivittämistä. Pääohjelmaan `main.py` ei tehdä muita muutoksia, kuin sellaisia, jotka liittyvät kehitystyön alla olevien modulien käyttöönottoon. Tässä kohtaa kommentointi on erittäin tärkeää. Uuden ominaisuuden muutoksien on erotuttava selkeästi pääohjelmasta ilman versiohallinnan työkaluja.
 ```python
 # Tämä on sovelluksen pääohjelma main.py
 
@@ -68,6 +69,9 @@ Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan.
 import settings1 # Tietokannan asetukset
 import feature1 # Haaran Feature1 uusi tai muokattu ohjelmakoodi
 import feature2 # Haaran Feature2 uusi tai muokattu ohjelmakoodi
+
+# Käynnistetään feature1:n toiminto
+feature1.funktio_x("Heikki", 42)
 
 ```
 
