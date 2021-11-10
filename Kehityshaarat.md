@@ -45,7 +45,7 @@ Kaaviossa `main`-haarasta on luotu `development`-haara. Jotta haara näkyisi, si
 
 Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toiminnolle oma python-moduli tai tarvittaessa useampia moduleita. Jos monta henkilöä tekee muutoksia yhteen samaan ohjelmatiedostoon, tuloksena on kaaos tai vähintäänkin vaikeasti ratkaistavia yhdistämisristiriitoja (merge conflict). Kun modulit on saatu valmiiksi / testauskuntoon, ne lisätään pääohjelmaan.
 
-Kun `development`-haarasta luodaan `feature1`-haara siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla.
+Kun `development`-haarasta luodaan `feature1`-haara siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla. Kuvissa tiedostojen "elinkaari" on merkitty keltaisella taustavärillä.
 
 ![Ominaisuushaaran moduli](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitF1.drawio.png)
 
