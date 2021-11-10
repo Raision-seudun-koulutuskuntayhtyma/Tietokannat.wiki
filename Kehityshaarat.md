@@ -49,9 +49,9 @@ Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toim
 # Tämä on sovelluksen pääohjelma
 
 # Kirjastojen ja modulien käyttöönotot
-import settings1.py
-import feature1.py
-import feature2.py
+import settings1
+import feature1
+import feature2
 
 ```
 
