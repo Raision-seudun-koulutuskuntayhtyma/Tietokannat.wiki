@@ -59,6 +59,8 @@ Kun `feature1`-haara on yhdistetty `development`-haaraan, se yhdistetään `feat
 
 ![Molemmat modulit ominaisuushaarassa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitDev.drawio.png)
 
+Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan. Ennen yhdistämistä `feature2`-haarassa voidaan tarvittaessa muokata myös `feature1-py`-modulia ilman ristiriidan syntymistä. Niiden välttämiseksi `feature1`-haara kannattaa tuhota `development`-haaraan yhdistämisen jälkeen, jotta kukaan ei enää työskentelisi tässä haarassa. `feature1.py`-modulia ei myöskään pitäisi muokata suoraan `development`-haarassa, jos siihen tehdään muutoksia myös `feature2`-haarassa. 
+
 ```python
 # Tämä on sovelluksen pääohjelma
 
