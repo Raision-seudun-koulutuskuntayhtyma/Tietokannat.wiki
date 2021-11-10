@@ -45,6 +45,20 @@ Kaaviossa `main`-haarasta on luotu `development`-haara. Jotta haara näkyisi, si
 
 Feature-haaroissa on järkevää luoda työstettävälle ominaisuudelle tai toiminnolle oma python-moduli tai tarvittaessa useampia moduleita. Jos monta henkilö tekee muutoksia yhteen samaan ohjelmatiedostoon, tuloksena on kaaos tai vähintäänkin vaikeasti ratkaistavia yhdistämisristiriitoja. Kun modulit on saatu valmiiksi / testauskuntoon, ne lisätään pääohjelmaan.
 
+Kun `development`-haarasta luodaan `feature1`-haara siihen lisätään uutta koodia varten moduli `feature1.py`, johon uusi koodi kirjoitetaan. Se tuodaan testausta varten pääohjelmaan `import`-komennolla.
+
+![Ominaisuushaaran moduli](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitF1.drawio.png)
+
+Kun `feature1`-haara yhdistetään `development`-haaraan `feature1.py`-moduli näkyy siellä ja sen valmistumisesta kerrotaan esim. daily scrum -palaverissa tai viimeistään review-tilaisuudessa, jotta muut kehitystiimin jäsenet voivat päivittää oman haaransa `development`-haarasta. 
+
+Vastaavasti haaraa `feature2` luotaessa tehdään moduli `feature2.py` ja lisätään se pääohjelmaan `main.py` `import`-komennolla.
+
+![Toisen kehityshaaran modulit](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitF2.drawio.png)
+
+Kun `feature1`-haara on yhdistetty `development`-haaraan, se yhdistetään `feature2`-haaraan. Tämän jälkeen `feature1.py` on osa `feature2`-haaraa.
+
+![Molemmat modulit ominaisuushaarassa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/ModulitDev.drawio.png)
+
 ```python
 # Tämä on sovelluksen pääohjelma
 
