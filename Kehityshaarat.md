@@ -37,7 +37,7 @@ Stash | Tilapäinen paikallinen haaran "jäädytys"
 Hyvä englanninkielinen kuvaus keskeisistä termeistä löytyy [Cloud Gurun sivuilta](https://acloudguru.com/blog/engineering/git-terms-explained)
 
 ## Strategiat
-Versioiden ja erityiseti haarojen hallintaan on olemassa useita vakiintuneita strategioita, joiden eduista ja haitoista käydään lähes samanlaista väittelyä kuin uskonnoista. Me käytämme tuotekehitys-ominaisuus-strategiaa tässä harjoituksessa. Sovelluksen komponentteja luodaan `development`-haarassa. Jokaiselle komponentille luodaan oma haara `feature/komponentin_nimi`. Onnistuneiden testien jälkeen komponentin haara yhdistetään `development`-haaraan. Tarvittaessa muut voivat päivittää oman komponenttihaaransa yhdistämällä `development`-haaran omaan `feature/komponentin_nimi`-haaraan. `Development`-haaran muutoksien yhdistämisestä työnalla olevaan haaraan keskustellaan päivittäisessä Scrum-palaverissa.
+Versioiden ja erityisesti haarojen hallintaan on olemassa useita vakiintuneita strategioita, joiden eduista ja haitoista käydään lähes samanlaista väittelyä kuin uskonnoista. Me käytämme tuotekehitys-ominaisuus-strategiaa tässä harjoituksessa. Sovelluksen komponentteja luodaan `development`-haarassa. Jokaiselle komponentille luodaan oma haara `feature/komponentin_nimi`. Onnistuneiden testien jälkeen komponentin haara yhdistetään `development`-haaraan. Tarvittaessa muut voivat päivittää oman komponenttihaaransa yhdistämällä `development`-haaran omaan `feature/komponentin_nimi`-haaraan. `Development`-haaran muutoksien yhdistämisestä työnalla olevaan haaraan keskustellaan päivittäisessä Scrum-palaverissa.
 
 ![Kehitys- ja ominaisuushaarat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/haarat.drawio.png)
 
@@ -61,7 +61,7 @@ Kun `feature1`-haara on yhdistetty `development`-haaraan, päivitetty `developme
 
 Kun `feature2`-haara on saatu valmiiksi, se yhdistetään `development`-haaraan. Ennen yhdistämistä `feature2`-haarassa voidaan tarvittaessa muokata myös `feature1-py`-modulia ilman ristiriidan syntymistä. Yhdistämisristiriitojen välttämiseksi `feature1`-haara kannattaa tuhota `development`-haaraan yhdistämisen jälkeen, jotta kukaan ei enää työskentelisi tässä haarassa. `feature1.py`-modulia ei myöskään pitäisi muokata suoraan `development`-haarassa, jos siihen tehdään muutoksia myös `feature2`-haarassa. 
 
-Esimerkissä ideana on luoda välttää kaikille yhteisten komponenttien tarpeetonta päivittämistä. Pääohjelmaan `main.py` ei tehdä muita muutoksia, kuin sellaisia, jotka liittyvät kehitystyön alla olevien modulien käyttöönottoon. Tässä kohtaa kommentointi on erittäin tärkeää. Uuden ominaisuuden aiheuttamien muutosten on erotuttava selkeästi pääohjelmasta myös ilman versiohallinnan työkaluja.
+Esimerkissä ideana on välttää kaikille yhteisten komponenttien tarpeetonta päivittämistä. Pääohjelmaan `main.py` ei tehdä muita muutoksia, kuin sellaisia, jotka liittyvät kehitystyön alla olevien modulien käyttöönottoon. Tässä kohtaa kommentointi on erittäin tärkeää. Uuden ominaisuuden aiheuttamien muutosten on erotuttava selkeästi pääohjelmasta myös ilman versiohallinnan työkaluja.
 
 ```python
 # Tämä on sovelluksen pääohjelma main.py
