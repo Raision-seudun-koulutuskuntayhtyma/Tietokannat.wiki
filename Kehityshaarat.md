@@ -97,4 +97,4 @@ Haarat ovat olennainen osa projektinhallintaa. **Suunnittelupalaverissa** (sprin
 2. Onko `development`-haara siinä vaiheessa, että voidaan alkaa valmistella uuden version julkaisua?
 3. Voidaanko `development`-haara yhdistää tämän sprintin jälkeen `main`-haaraan?
 
-**Retrospektiivissä** tarkastellaan edellisten kohtien onnistumista ja yritetään oppi mahdollisesti tehdyistä virheistä. 
+**Retrospektiivissä** tarkastellaan edellisten kohtien onnistumista ja yritetään oppia mahdollisesti tehdyistä virheistä. 
