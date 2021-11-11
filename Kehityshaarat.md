@@ -82,12 +82,19 @@ Asioiden muistamista ja ajanhallintaa helpottamaan voi käyttää Github:n proje
 ![Projektinhallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Projekti.png)
 
 Haarat ovat olennainen osa projektinhallintaa. **Suunnittelupalaverissa** (sprint planning) sovitaan:
-1. Mitä töitä sprintin aikana tehdään
-2. Kuka ne tekee
-3. Paljonko kunkin työn tekemiseen tarvitaan aikaa
-4. Minkä nimisiä haaroja sprinttiä varten luodaan
-5. Miten sprintin aikana syntyvät kooditiedostot nimetään (nimi ja mahdollinen hakemistohierarkia) 
+1. Mitä töitä sprintin aikana tehdään?
+2. Kuka ne tekee?
+3. Paljonko kunkin työn tekemiseen tarvitaan aikaa?
+4. Minkä nimisiä haaroja sprinttiä varten luodaan?
+5. Miten sprintin aikana syntyvät kooditiedostot nimetään (nimi ja mahdollinen hakemistohierarkia)? 
 
-**Aamupalaverissa** (daily scrum) kerrotaan vähintään
-1. Mitkä komponentit ovat valmistuneet
-2. Voidaanko ne yhdistää ilman 
+**Aamupalaverissa** (daily scrum) kerrotaan vähintään:
+1. Mitkä komponentit ovat valmistuneet.
+2. Voidaanko ne yhdistää `development`-haaraan ilman katselmointia (review).
+
+**Katselmointitilaisuudessa** (review) selvitetään:
+1. Mitkä komponentit ovat yhdistettävissä `development`-haaraan?
+2. Onko `development`-haara siinä vaiheessa, että voidaan alkaa valmistella uuden version julkaisua?
+3. Voidaanko `development`-haara yhdistää tämän sprintin jälkeen `main`-haaraan?
+
+**Retrospektiivissä** tarkastellaan edellisten kohtien onnistumista ja yritetään oppi mahdollisesti tehdyistä virheistä. 
