@@ -83,7 +83,7 @@ Kun tarpeelliset tiedot on syötetty `SQL`-välilehdellä näkyvät seuraavat ti
      "Create" -> "Database..." 
      - Omistajaksi ("Owner") juuri luotu käyttäjä
 
-Kun luot tietokantaa varmista, että merkkilaji (1) ja aakkostus (2) toimivat oikealla tavalla:
+Kun luot tietokantaa varmista, että merkkien koodaus (1) ja aakkostus (2) toimivat oikealla tavalla. Oikea aakkostus vaihtaa myös merkkilajiksi oikean Windows-merkistön:
 
 ![Merkistö ja aakkostus](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/KannanMerkist%C3%B6JaLajittelu.png)
 
