@@ -87,6 +87,23 @@ Kun luot tietokantaa varmista, että merkkilaji (1) ja aakkostus (2) toimivat oi
 
 ![Merkistö ja aakkostus](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/KannanMerkist%C3%B6JaLajittelu.png)
 
+Tietokannan luonnissa käytetyt asetukset näkyvät kokonaisuudessaan `SQL`-välilehdellä. Luontiskripti on kokonaisuudessaan seuraava (Linux-käyttäjä olisi varmaan luonut tämän ilman graafista käyttöliittymää):
+
+```sql
+-- Database: djangosovellus
+
+-- DROP DATABASE djangosovellus;
+
+CREATE DATABASE djangosovellus
+    WITH 
+    OWNER = sovelluksen_nimi
+    ENCODING = 'UTF8'
+    LC_COLLATE = 'Finnish_Finland.1252'
+    LC_CTYPE = 'Finnish_Finland.1252'
+    TABLESPACE = pg_default
+    CONNECTION LIMIT = -1;
+```
+
 2. Asenna psycopg2-ajuri Django-projektin virtuaaliympäristöön.
    *HUOM!* Varmista, että virtuaaliympäristö on aktiivinen
    eli `(venv)` näkyy komentokehotteen rivillä.
