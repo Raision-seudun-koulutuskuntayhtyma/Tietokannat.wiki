@@ -77,5 +77,17 @@ feature1.funktio_x("Heikki", 42)
 ```
 
 # Projektinhallinta
+Asioiden muistamista ja ajanhallintaa helpottamaan voi käyttää Github:n projektivälilehden työkaluja. Seuraavassa kuvassa on esimerkki sprintti-kohtaisesta suunnitelmasta.
 
 ![Projektinhallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Projekti.png)
+
+Haarat ovat olennainen osa projektinhallintaa. **Suunnittelupalaverissa** (sprint planning) sovitaan:
+1. Mitä töitä sprintin aikana tehdään
+2. Kuka ne tekee
+3. Paljonko kunkin työn tekemiseen tarvitaan aikaa
+4. Minkä nimisiä haaroja sprinttiä varten luodaan
+5. Miten sprintin aikana syntyvät kooditiedostot nimetään (nimi ja mahdollinen hakemistohierarkia) 
+
+**Aamupalaverissa** (daily scrum) kerrotaan vähintään
+1. Mitkä komponentit ovat valmistuneet
+2. Voidaanko ne yhdistää ilman 
