@@ -70,9 +70,15 @@ PostgreSQL-tietokannan saa Django-projektiin käyttöön seuraavasti.
      oikealla hiiren napilla ja valitsemalla "Create" -> "Login/Group Role..."
      - Käyttäjätunnus tulee kohtaan "Name".
      - Huomaa laittaa luodulle käyttäjälle myös salasana välilehdellä "Definition".
+
+![Käyttäjän ja ryhmän ero](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/LoginRooli.png)
+
+PostgreSQL-tietokannassa ryhmällä (group role) ei ole `login`-oikeutta, mutta käyttäjällä on (1). Muista lisätä tämä ominaisuus, kun luot sovellukselle käyttäjätunnusta. Jos sovelluksen pitää pystyä luomaan tietokantoja, siihen pitää erikseen antaa luontioikeus (2).
    * Vastaavasti tietokannan luominen kohdasta "Databases" -> oikea klikki
      "Create" -> "Database..." 
      - Omistajaksi ("Owner") juuri luotu käyttäjä
+
+
 2. Asenna psycopg2-ajuri Django-projektin virtuaaliympäristöön.
    *HUOM!* Varmista, että virtuaaliympäristö on aktiivinen
    eli `(venv)` näkyy komentokehotteen rivillä.
