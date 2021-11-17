@@ -132,6 +132,6 @@ Tietokantapalvelimia käytettäessä kannattaa muistaa, että ne tallentavat num
 
 ![Esitystapojen erot](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/NumeerinenEsitystapa.png)
 
-Java-pohjainen `dBeaver` käyttää suurempaa desimaalien määrää kuin tietokanta, jonka seurauksena luvun 12.3 desimaaleihin on syntynyt virhe. Ohjelma sallii myös `,`:n käyttämisen tuhat erottimena. `pgAdmin 4` taas antaa virheilmoituksen, jos numerossa on mukana `,`.
+Java-pohjainen `dBeaver` käyttää suurempaa desimaalien määrää kuin tietokanta, jonka seurauksena luvun 12.3 desimaaleihin on syntynyt virhe. Ohjelma sallii myös `,`:n käyttämisen tuhaterottimena. `pgAdmin 4` taas antaa virheilmoituksen, jos numerossa on mukana `,`.
 
 Numeeriset tietotyypit on kuvattu PostgreSQL:n dokumentaatiossa [https://www.postgresql.org/docs/10/datatype-numeric.html](https://www.postgresql.org/docs/10/datatype-numeric.html).
