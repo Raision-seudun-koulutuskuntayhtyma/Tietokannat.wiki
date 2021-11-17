@@ -128,12 +128,12 @@ CREATE DATABASE djangosovellus
     loit kohdassa 1.
 
 # Numeeriset tietotyypit
-Tietokantapalvelimia käytettäessä kannattaa muistaa, että ne tallentavat numeerista tietoa aina samassa muodossa (desimaalierottimena piste, ei tuhaterotinta). Käyttöliittymänä toimiva sovellus tai tietokannan hallintajärjselmän ohjelmisto voi muuttaa desimaalierottimen tai tuhaterottimen kansalliseen muotoon, esim Suomessa käytettyyn desimaalipilkkuun ja välilyöntiin tuhansien ja miljoonien välissä. Kaikki hallintasovellukset eivät tue muunnoksia lainkaan ja kannattaakin etukäteen tarkistaa, missä muodossa numeeristen arvojen pitää olla, että ne saadaan tallennettua tai tuotua tietokantaan. Seuraavassa kuvassa näkyyvät samat numeroarvot `dBeaver`- ja `pgAdmin 4`-ohjelman kautta.
-
-> :warning: Micrsoft SQL Server käyttää graafisessa käyttöliittymässä kansallisia erotinmerkkejä ja merkkipohjaisessa amerikkalaista tapaa. `Query`-ikkuna on myös merkkipohjainen työkalu.
+Tietokantapalvelimia käytettäessä kannattaa muistaa, että ne tallentavat numeerista tietoa aina samassa amerikkalaisessa muodossa  (desimaalierottimena piste, ei tuhaterotinta). Käyttöliittymänä toimiva sovellus tai tietokannan hallintajärjselmän ohjelmisto voi muuttaa desimaalierottimen tai tuhaterottimen kansalliseen muotoon, esim. Suomessa käytettyyn desimaalipilkkuun ja välilyöntiin tuhansien ja miljoonien välissä. Kaikki hallintasovellukset eivät tue muunnoksia lainkaan ja kannattaakin etukäteen tarkistaa, missä muodossa numeeristen arvojen pitää olla, että ne saadaan tallennettua tai tuotua tietokantaan. Seuraavassa kuvassa näkyyvät samat numeroarvot `dBeaver`- ja `pgAdmin 4`-ohjelman kautta.
 
 ![Esitystapojen erot](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/NumeerinenEsitystapa.png)
 
 Java-pohjainen `dBeaver` käyttää suurempaa desimaalien määrää kuin tietokanta, jonka seurauksena luvun 12.3 desimaaleihin on syntynyt virhe. Ohjelma sallii myös `,`:n käyttämisen tuhaterottimena. `pgAdmin 4` taas antaa virheilmoituksen, jos numerossa on mukana `,`.
 
 Numeeriset tietotyypit on kuvattu PostgreSQL:n dokumentaatiossa [https://www.postgresql.org/docs/10/datatype-numeric.html](https://www.postgresql.org/docs/10/datatype-numeric.html).
+
+> :warning: Micrsoft SQL Server käyttää graafisessa käyttöliittymässä kansallisia erotinmerkkejä ja merkkipohjaisessa amerikkalaista tapaa. `Query`-ikkuna on myös merkkipohjainen työkalu. Samanalisia ominaisuuksia löytyy myös monitoimittajaympäristöön tarkoitetuista hallintasovelluksista.
