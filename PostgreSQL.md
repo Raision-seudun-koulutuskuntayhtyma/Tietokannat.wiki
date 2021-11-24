@@ -147,6 +147,6 @@ Chris Kolkmanin tekemä laajennus mahdollistaa yhteyden muodostamisen ja tietoka
 
 ![Laajennuksen käyttö](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/PGKysely.png)
 
-Laajennus avataan kuvakkeesta (1). Yhteys uuteen tietokantaan muodostetaan lisäyspainikkeella (2). Sen painaminen käynnistää kysymyssarjan, jossa annetaan palvelimen, tietokannan ja kirjautujan tiedot. Tietokannan objekteja voi selata hakemistopuussa (3). Klikkaamalla tietokantaa hiiren 2-painikkeella pääsee luomaan uusia kyselyitä kyselyikkunaan (4). Kyselyt suoritetaan hiiren 2-painikkeella kyselyikkunassa (5).
+Laajennus avataan kuvakkeesta (1). Yhteys uuteen tietokantaan muodostetaan lisäyspainikkeella (2). Sen painaminen käynnistää kysymyssarjan, jossa annetaan palvelimen, tietokannan ja kirjautujan tiedot. Tietokannan objekteja voi selata hakemistopuussa (3). Klikkaamalla tietokantaa hiiren 2-painikkeella pääsee luomaan uusia kyselyitä kyselyikkunaan (4). Ne suoritetaan hiiren 2-painikkeella kyselyikkunassa (5).
 
 Kuvan tietokantapalvelimena on paikalliseen koneeseen asennettu PostgreSQL-palvelin. Kun Visual Studio Code keskustelee samassa tieto- tai virtuaalikoneessa sijaitsevan palvelimen kanssa, käytetään palvelimen nimenä loopback IP-osoitetta `127.0.0.1`. Tätä osoitetta vastaava konenimi on `localhost`, jota voi myös käyttä. 
