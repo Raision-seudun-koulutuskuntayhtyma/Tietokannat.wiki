@@ -137,3 +137,14 @@ Java-pohjainen `dBeaver` käyttää suurempaa desimaalien määrää kuin tietok
 Numeeriset tietotyypit on kuvattu PostgreSQL:n dokumentaatiossa [https://www.postgresql.org/docs/10/datatype-numeric.html](https://www.postgresql.org/docs/10/datatype-numeric.html).
 
 > :warning: Micrsoft SQL Server käyttää graafisessa käyttöliittymässä kansallisia erotinmerkkejä ja merkkipohjaisessa amerikkalaista tapaa. `Query`-ikkuna on myös merkkipohjainen työkalu. Samanalisia ominaisuuksia löytyy myös monitoimittajaympäristöön tarkoitetuista hallintasovelluksista.
+
+# VSC:n PostgreSQL-laajennus 
+Visual Studio Code -editoriin voi lisätä laajennuksen, jolla pääsee suoraan tietokantaan ilman hallintasovellusta:
+
+![Postgresql laajennus](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/VSCPGLaajennus.png)
+
+Chris Kolkmanin tekemä laajennus mahdollistaa yhteyden muodostamisen ja tietokantaobjektien selailun. Myös Microsoftin tekemän laajennuksen voi asentaa, jolloin saadaan laajempi Intellisense-tuki.
+
+![Laajennuksen käyttö](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/PGKysely.png)
+
+Laajennus avataan kuvakkeesta (1). Yhteys uuteen tietokantaan muodostetaan lisäyspainikkeella (2). Sen painaminen käynnistää kysymyssarjan, jossa annetaan palvelimen, tietokannan ja kirjautujan tiedot. Tietokannan objekteja voi selata hakemistopuussa (3). Klikkaamalla tietokantaa hiiren 2-painikkeella pääsee luomaan uusia kyselyitä kyselyikkunaan (4). Kyselyt suoritetaan hiiren 2-painikkeella kyselyikkunassa (5).
