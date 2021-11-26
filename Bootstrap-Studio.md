@@ -14,6 +14,6 @@ Kun muunnos on tehty, muokkaustoiminnot ilmestyvät hiiren 2-painikkeen valikkoo
 
 ![Muokkaustoiminnot valikossa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Htmlmuokkaus2.png)
 
-Muokkauskelpoinen dokumentti avautuu tyyliruutuun (1), jossa sitä voidaan muokata kaikilta osin. 
+Muokkauskelpoinen dokumentti avautuu tyyliruutuun (1), jossa sitä voidaan muokata kaikilta osin. Muokkaukset näkyvät piirtotilassa `Apply`-painikkeen painamisen jälkeen.
 
 ![Muokattava koodi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Htmlmuokkaus3.png)
