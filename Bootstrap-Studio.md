@@ -10,7 +10,7 @@ Kun komponentti vedetään piirtotilaan se ei ole suoraan koodista muokattavissa
 
 ![Muuttaminen HTML-muotoon](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Htmlmuokkaus1.png)
 
-Kun muunnos on tehty, muokkaustoiminnot ilmestyvät hiiren 2-painikkeen valikkoon (1). `Edit`-toiminto luo elementistä muokattavan tiedoston ja `Open In`-sivuvalikosta elementin koodin saa avattua ulkoisessa editorissa, esim. Visual Studio Code -editorissa. Elementin tyypiksi tulee nyt `Custom Code`
+Kun muunnos on tehty, muokkaustoiminnot ilmestyvät hiiren 2-painikkeen valikkoon (1). `Edit`-toiminto luo elementistä muokattavan tiedoston ja `Open In`-sivuvalikosta elementin koodin saa avattua ulkoisessa editorissa, esim. Visual Studio Code -editorissa. Elementin tyypiksi tulee nyt `Custom Code`. Muunnos HTML-muotoon voidaan tehdä myös `Overview`-ruudussa.
 
 ![Muokkaustoiminnot valikossa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/blob/main/docs/pics/Htmlmuokkaus2.png)
 
