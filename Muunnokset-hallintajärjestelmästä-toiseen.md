@@ -46,13 +46,13 @@ Jos tauluja on paljon tämä on melko työlästä. Edellinen komento ei kuitenka
 ```sql
 -- Funktiolla setval(sekvenssin_nimi, viimeisin_arvo) voidaan muuttaa arvoa kuten ALTER SEQUENCE sekvenssin_nimi RESTART-komennolla,
 -- mutta se hyväksyy arvokseen myös muuttujan tai alikyselyn
--- COALESCE-funktio palauttaa ensimmäisen NULL-arvosta poikkeavan parametrin, jos MAX-arvoa ei ole, eli taulu on tyhjä, annetaan arvoksi 1
+-- COALESCE-funktio palauttaa ensimmäisen NULL-arvosta poikkeavan parametrin: jos MAX-arvoa ei ole, eli taulu on tyhjä, annetaan arvoksi 1
 SELECT setval('public.asiakas_asiakasnumero_seq', COALESCE((SELECT MAX(asiakasnumero) FROM public.asiakas),1));
 ```
-Jos tietokanta on tuotantokäytössä tai sillä on useampia käyttäjiä kannattaa samalla estää muita lisäämästä tietoja tauluun sillä aikaa, kun sekvenssinumeroita päivitetään. Esimerkki seuraavassa skriptissä:
+Jos tietokanta on tuotantokäytössä tai sillä on useampia käyttäjiä, kannattaa samalla estää muita lisäämästä tietoja tauluun sillä aikaa, kun sekvenssinumeroita päivitetään. Esimerkki seuraavassa skriptissä:
 
 ```sql
---Aloitetaan transaktio, jotta taulu voidaan lukita (lukituksen voi määritellä vain tapahtuman sisälle)
+--Aloitetaan transaktio, jotta taulu voidaan lukita (lukituksen voi määritellä vain tapahtuman sisälle), WORK-sana ei ole pakollinen
 BEGIN WORK;
 
 --Lukitaan taulu muutoksen ajaksi, jottei joku toinen pääse lisäämään tauluun jotain ja muuttamaan sekvenssinumeroa
