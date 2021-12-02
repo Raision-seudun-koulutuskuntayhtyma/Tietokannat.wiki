@@ -49,3 +49,18 @@ Jos tauluja on paljon tämä on melko työlästä. Edellinen komento ei kuitenka
 -- COALESCE-funktio palauttaa ensimmäisen NULL-arvosta poikkeavan parametrin, jos MAX-arvoa ei ole, eli taulu on tyhjä, annetaan arvoksi 1
 SELECT setval('public.asiakas_asiakasnumero_seq', COALESCE((SELECT MAX(asiakasnumero) FROM public.asiakas),1));
 ```
+Jos tietokanta on tuotantokäytössä tai sillä on useampia käyttäjiä kannattaa samalla estää muita lisäämästä tietoja tauluun sillä aikaa, kun sekvenssinumeroita päivitetään. Esimerkki seuraavassa skriptissä:
+
+```sql
+--Aloitetaan transaktio, jotta taulu voidaan lukita (lukituksen voi määritellä vain tapahtuman sisälle)
+BEGIN WORK;
+
+--Lukitaan taulu muutoksen ajaksi, jottei joku toinen pääse lisäämään tauluun jotain ja muuttamaan sekvenssinumeroa
+LOCK TABLE public.asiakas IN EXCLUSIVE MODE
+
+--Asetetaan uusia arvo sekvenssille
+SELECT setval('public.asiakas_asiakasnumero_seq', COALESCE((SELECT MAX(asiakasnumero) FROM public.asiakas),1))
+
+--Päätetään transaktio, jolloin lukitus poistuu
+COMMIT WORK;
+```
