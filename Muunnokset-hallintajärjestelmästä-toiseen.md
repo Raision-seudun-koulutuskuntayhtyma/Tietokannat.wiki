@@ -33,3 +33,19 @@ CREATE TABLE  "tyokalu" (
          CONSTRAINT tyokalu_pk PRIMARY KEY("tyokalukoodi")
 ```
 Koska tietokantaobjektien nimissä ei ole välilyöntejä, lainausmerkit voitaisiin jättää pois.
+
+# dBeaver
+dBeaver mahdollistaa tietokannan taulun siirtämisen suoraan tietokannasta toiseen. Microsoft SQL Server tietokannan taulut saadaan siirrettyä perusavaimineen päivineen PostgreSQL-tietokantaan. Ongelmaksi jää kuitenkin se, ettei toiminto päivitä PostgreSQL:n sekvenssinumeroita. Sekvenssinumeroita voi päivittää käsin seuraavasti:
+
+```sql
+ALTER SEQUENCE public.asiakas_asiakasnumero_seq
+	RESTART 144;
+```
+Jos tauluja on paljon tämä on melko työlästä. Edellinen komento ei kuitenkaan hyväksy arvokseen muuttujia tai alikyselyllä saatuja tietoja. Tämä käy ilmi, kun lukee dokumentaation riittävän tarkasti. Sieltä löytyy kuitenkin `setval()`-funktio, jolla sekvenssinumeroinnin saa  korjattua. Seuraavassa esimerkissä on komento, jolla numerointi voidaan korjata, mikäli tietokannalla ei ole muita käyttäjiä.
+
+```sql
+-- Funktiolla setval(sekvenssin_nimi, viimeisin_arvo) voidaan muuttaa arvoa kuten ALTER SEQUENCE sekvenssin_nimi RESTART-komennolla,
+-- mutta se hyväksyy arvokseen myös muuttujan tai alikyselyn
+-- COALESCE-funktio palauttaa ensimmäisen NULL-arvosta poikkeavan parametrin, jos MAX-arvoa ei ole, eli taulu on tyhjä, annetaan arvoksi 1
+SELECT setval('public.asiakas_asiakasnumero_seq', COALESCE((SELECT MAX(asiakasnumero) FROM public.asiakas),1));
+```
